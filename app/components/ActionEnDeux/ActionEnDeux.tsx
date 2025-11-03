@@ -8,7 +8,7 @@ import BoxLien from "./BoxLien";
 const ActionsDeux = () => {
   return (
     <>
-     <div className="min-h-screen w-full bg-gradient-to-b from-[#fcb040] to-white">
+      <div className="min-h-screen w-full bg-gradient-to-b from-[#fcb040] to-white flex flex-col relative z-10 pb-40">
         <div className="md:mx-[10%] sm:mx-[2%]">
           <div className="w-[100%]">
             <BoxTitre />
@@ -31,9 +31,9 @@ const ActionsDeux = () => {
             <div className="md:w-[40%] sm:w-[100%] self-center md:ml-[10%] sm:ml-[0%] mb-4 ">
               <BoxTexteDeux />
             </div>
-            <div className="md:relative md:w-[45%] md:mr-[5%] sm:mr-[3%] -mt-32 sm:absolute md:opacity-100 sm:opacity-20">
-              <BoxLien />
-            </div>
+     <div className="md:relative md:w-[45%] md:mr-[5%] sm:mr-[3%] md:-translate-y-20 sm:translate-y-0 transform md:opacity-100 sm:opacity-20">
+  <BoxLien />
+</div>
           </div>
         </div>
 
@@ -41,6 +41,6 @@ const ActionsDeux = () => {
       </div>
     </>
   );
-}
+};
 
-export default ActionsDeux
+export default ActionsDeux;

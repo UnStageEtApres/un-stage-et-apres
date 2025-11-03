@@ -40,6 +40,9 @@ main {
   background-image: linear-gradient(to bottom, transparent, #fcb040);
 }
 
+#outils {
+  scroll-margin-top: calc(-50rem); /* replace with your actual navbar height */
+}
 #ecorientation {
   background-image: linear-gradient(to bottom right, transparent, #ffffff),
     linear-gradient(to bottom, #144f93, #144f93);

@@ -474,12 +474,12 @@ export default function Outils() {
               href="https://www.1eleve1stage.education.gouv.fr"
               target="_blank"
             >
-              <Button
+              <motion.div
                 whileHover={{ scale: 0.92 }}
                 className="bg-useabl hover:bg-useayl mt-4 md:p-2"
               >
                 Découvrez la plateforme
-              </Button>
+              </motion.div>
             </a>
           </div>
           <div className="z-30 md:block md:rotate-12 sm:rotate-0 w-[40%] text-center mt-16 sm:hidden">

@@ -28,7 +28,6 @@ const BoxCaroussel = () => {
     "/Actions6.jpg",
     "/Actions7.jpg",
     "/Actions8.jpg",
-    "/Actions9.jpg",
     "/Actions10.jpg",
     "/Actions11.jpg",
     "/Actions12.jpg",
