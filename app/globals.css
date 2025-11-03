@@ -10,17 +10,142 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --color-useayl: #fcb040;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
+    --background: #fcb040;
     --foreground: #ededed;
   }
 }
 
+html,
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  height: 100%;
+  min-height: 100vh;
+  scroll-behavior: smooth;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  background-color: #fcb040;
+  font-family: 'Prompt', sans-serif;
+}
+
+main {
+  background-color: #fcb040;
+  background-image: linear-gradient(to bottom, transparent, #fcb040);
+}
+
+#ecorientation {
+  background-image: linear-gradient(to bottom right, transparent, #ffffff),
+    linear-gradient(to bottom, #144f93, #144f93);
+}
+
+.emc {
+  background-image: url('/rond1.svg');
+  background-position: left top;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+.emcDeux {
+  background-image: url('/rond2.svg');
+  background-position: right;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+.ballon {
+  background: linear-gradient(180deg, #ffffff 0%, #fcb040 100%), url('/ballon.png');
+  background-position: left bottom;
+  background-repeat: no-repeat;
+}
+
+#navbar {
+  transition: all 800ms ease-in;
+}
+
+.navbar {
+  position: relative;
+  z-index: 50;
+  height: 140px;
+  width: 100%;
+}
+
+.sticky-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+
+.active {
+  color: #144f93;
+}
+.bg-useabl {
+  background-color: #144f93;
+}
+
+.bg-useayl {
+  background-color: #fcb040;
+}
+.omar {
+  background-image: url('/omar.jpg');
+}
+
+#fondAction {
+  background-color: #144f93;
+  background-size: cover;
+  clip-path: polygon(100% -15%, 100% 100%, 0% 100%, 0% 0%, 55% 5%);
+}
+
+.cercleUn { 
+  background-color: #144f93;
+  clip-path: circle(15%);
+}
+
+.cercleDeux {
+  background-color: #144f93;
+  clip-path: circle(30%);
+}
+
+.cercleTrois {
+  background-color: #144f93;
+  clip-path: circle(60%);
+}
+
+.player-wrapper {
+  position: relative;
+  padding-top: 177%;
+}
+
+.react-player {
+  position: absolute;
+  top: 0;
+}
+
+section .gch {
+  display: block;
+  transform: translateX(-800px);
+  opacity: 0;
+}
+
+section .drt {
+  display: block;
+  transform: translateX(1800px);
+  opacity: 0;
+}
+
+section .centre {
+  display: block;
+  transform: scale(0);
+  opacity: 0;
+}
+
+section .centreDeux {
+  display: flex;
+  transform: scale(0);
+  opacity: 0;
 }

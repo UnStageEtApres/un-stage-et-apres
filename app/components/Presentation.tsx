@@ -18,16 +18,18 @@ const Boxpresentation = () => {
   return (
     <>
       <motion.div
-        className="boxTitre md:mt-[3%] md:mx-[10%] sm:mx-2 sm:my-0"
-        ref={ref}
-        variants={{
-          visible: { opacity: 1, transition: { duration: 0.5, delay: 0.5 } },
-          hidden: { opacity: 0 },
-        }}
-        initial="hidden"
-        animate={control}
+        {...({
+          className: "boxTitre md:mt-[3%] md:mx-[10%] sm:mx-2 sm:my-0",
+          ref,
+          variants: {
+            visible: { opacity: 1, transition: { duration: 0.5, delay: 0.5 } },
+            hidden: { opacity: 0 },
+          },
+          initial: "hidden",
+          animate: control,
+        } as React.ComponentProps<typeof motion.div>)}
       >
-        <div className=" bg-useabl rounded-3xl flex justify-between items-end">
+        <div className="bg-useabl rounded-3xl flex justify-between items-end">
           <div className="p-[5%] md:w-[70%] sm:w-[100%]">
             <h1 className="text-white font-bold md:text-[3.5vw] lg:text-left sm:text-center sm:text-[8vw]">
               {`L'association`}
@@ -46,7 +48,7 @@ const Boxpresentation = () => {
             </p>
           </div>
           <div className="w-[30%] mr-[10%] sm:hidden md:block">
-            <img src="/carte.png" />
+            <img src="./carte.png"></img>
           </div>
         </div>
       </motion.div>

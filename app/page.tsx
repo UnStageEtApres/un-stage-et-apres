@@ -38,12 +38,12 @@ export default function Home() {
       >
         <ActionsDeux />
       </section>
-      {/* <section
+      <section
         id="outils"
         className="font-prompt min-w-screen md:min-h-auto md:pt-[8%] sm:pt-[5%] bg-useayl"
       >
         <Outils />
-      </section> */}
+      </section>
       {/*
        
         <section
