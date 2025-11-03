@@ -8,7 +8,7 @@ import BoxLien from "./BoxLien";
 const ActionsDeux = () => {
   return (
     <>
-      <div className="h-full w-screen bg-gradient-to-t from-white">
+     <div className="min-h-screen w-full bg-gradient-to-b from-[#fcb040] to-white">
         <div className="md:mx-[10%] sm:mx-[2%]">
           <div className="w-[100%]">
             <BoxTitre />

@@ -26,7 +26,7 @@ const BoxTitre = () => {
         initial="hidden"
         animate={control}
       >
-        <h1 className="text-useabl font-bold md:text-[3.5vw] lg:text-left sm:text-center sm:text-[8vw]">
+        <h1 className="active font-bold md:text-[3.5vw] lg:text-left sm:text-center sm:text-[8vw]">
           Nos actions
         </h1>
       </motion.div>
