@@ -3,7 +3,7 @@ import Intro from "./components/Intro";
 import Presentation from "./components/Presentation";
 import Navbar from "./components/NavBar";
 import ActionsDeux from "./components/ActionEnDeux/ActionEnDeux";
-import Outils from "./components/Outil";
+import Outils from "./components/Outils/Outil";
 
 // import Partenaires from "./partenaires";
 
