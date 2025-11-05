@@ -6,6 +6,8 @@ import ActionsDeux from "./components/ActionEnDeux/ActionEnDeux";
 import Outils from "./components/Outils/Outil";
 import Equipe from "./components/Equipe";
 import Partenaire from "./components/Partenaire";
+import Contact from "./components/Contact";
+import Footer from "./footer";
 
 export default function Home() {
   return (
@@ -32,10 +34,7 @@ export default function Home() {
       </section>
 
       {/* Actions Section */}
-      <section
-        id="actions"
-        className="w-full min-h-screen"
-      >
+      <section id="actions" className="w-full min-h-screen">
         <ActionsDeux />
       </section>
 
@@ -54,13 +53,21 @@ export default function Home() {
       >
         <Equipe />
       </section>
-            {/* Equipe Partenaires */}
+      {/* Equipe Partenaire */}
       <section
-        id="equipe"
+        id="partenaire"
         className="w-full min-h-screen md:py-[2%] sm:py-[5%] bg-useayl"
       >
         <Partenaire />
       </section>
+      {/* Equipe Contact */}
+      <section
+        id="contact"
+        className="w-full min-h-screen md:py-[2%] sm:py-[5%] bg-useayl"
+      >
+        <Contact />
+      </section>
+      <Footer/>
     </div>
   );
 }

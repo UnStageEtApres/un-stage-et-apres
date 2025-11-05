@@ -29,7 +29,7 @@ const BoxEmc = () => {
             whileHover={{ scale: 0.92 }}
             whileTap={{ scale: 0.9, borderRadius: "100%" }}
           >
-            <Link href="enmodecarriere">
+            <Link href="EnModeCarriere">
               {" "}
               <img
                 className="z-10 rounded-xl hover:cursor-pointer hover:opacity-50 md:mt-24 sm:mt-0 mb-4"

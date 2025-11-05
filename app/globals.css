@@ -46,14 +46,15 @@ main {
 }
 
 .emc {
-  background-image: url('/rond1.svg');
+  background-color: #ffffff;
+  background-image: url('../public/rond1.svg');
   background-position: left top;
   background-size: contain;
   background-repeat: no-repeat;
 }
 
 .emcDeux {
-  background-image: url('/rond2.svg');
+  background-image: url('../public/rond2.svg');
   background-position: right;
   background-size: contain;
   background-repeat: no-repeat;

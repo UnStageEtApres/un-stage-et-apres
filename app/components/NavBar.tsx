@@ -114,7 +114,7 @@ const Navbar = () => {
             transition={{ type: "spring", stiffness: 400, damping: 10 }}
           >
             <a
-              href="#partenaires"
+              href="#partenaire"
               className="text-[1.3vw] font-semibold leading-6 text-white hover:text-useabl focus:text-useabl active:text-useabl"
             >
               Partenaires
@@ -125,7 +125,7 @@ const Navbar = () => {
             transition={{ type: "spring", stiffness: 400, damping: 10 }}
           >
             <a
-              href="#contacts"
+              href="#contact"
               className="text-[1.3vw] font-semibold leading-6 text-white hover:text-useabl focus:text-useabl active:text-useabl"
             >
               Contacts
