@@ -106,7 +106,7 @@ const Navbar = () => {
               href="#equipe"
               className="text-[1.3vw] font-semibold leading-6 text-white hover:text-useabl focus:text-useabl active:text-useabl"
             >
-              {`L'Equipe`}
+              {`L'`}Equipe
             </a>
           </motion.div>
           <motion.div

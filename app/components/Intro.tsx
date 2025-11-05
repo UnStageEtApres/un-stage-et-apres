@@ -30,7 +30,7 @@ const Intro = () => {
           rel="noopener noreferrer"
         >
           <span className="pr-4 pt-6 text-white md:text-[1.1rem] sm:text-[4vw] md:w-[20%] sm:w-[100%]">
-            Découvrez l'association
+            Découvrez {`l'`}association
           </span>
           <span className="mt-8 transition ease-in-out delay-150 active hover:rotate-[135deg] hover:text-white duration-300 scroll-smooth ">
             <RocketLaunchIcon className="h-16 w-16 " />
