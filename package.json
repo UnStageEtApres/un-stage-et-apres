@@ -2,10 +2,13 @@
   "name": "un-stage-et-apres",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
+    "serve": "node server.js",
+    "build:serve": "npm run build && npm run serve",
     "lint": "eslint"
   },
   "dependencies": {
@@ -13,6 +16,7 @@
     "@heroicons/react": "^2.0.18",
     "@material-tailwind/react": "^2.0.6",
     "@react-spring/web": "^9.7.3",
+    "express": "^5.1.0",
     "framer-motion": "^10.16.4",
     "next": "16.0.1",
     "react": "^18.3.1",
