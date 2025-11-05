@@ -2,15 +2,14 @@
 
 import { RocketLaunchIcon } from "@heroicons/react/20/solid";
 import { motion } from "framer-motion";
-import { animated } from "@react-spring/web";
 
 const Intro = () => {
   return (
        <>
       <div className=" w-[65%] bottom-0 absolute md:block sm:hidden ">
-        <animated.div>
-          <img src="./imageUn.png"></img>
-        </animated.div>
+        <div>
+          <img src="./imageUn.png" alt="Illustration"></img>
+        </div>
       </div>
       <div className="relative w-auto md:text-right sm:text-center sm:justify-center md:mr-[8%] sm:px-6 sm:pt-0">
        <motion.div>

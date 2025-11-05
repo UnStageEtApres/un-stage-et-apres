@@ -5,7 +5,6 @@ import { Dialog, Popover } from "@headlessui/react";
 import { Bars3Icon, XMarkIcon } from "@heroicons/react/24/outline";
 import { useInView } from "react-intersection-observer";
 import { motion, useAnimation } from "framer-motion";
-import Image from "next/image";
 
 const Navbar = () => {
   const control = useAnimation();
@@ -13,12 +12,12 @@ const Navbar = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = React.useState(false);
   const [ref, inView] = useInView();
 
-	const stickNavbar = () => {
-  if (window !== undefined) {
-    const windowHeight = window.scrollY;
-    windowHeight > 350 ? setStickyClass("sticky-nav") : setStickyClass("");
-  }
-};
+  const stickNavbar = () => {
+    if (window !== undefined) {
+      const windowHeight = window.scrollY;
+      setStickyClass(windowHeight > 350 ? "sticky-nav" : "");
+    }
+  };
 
   React.useEffect(() => {
     if (inView) {
@@ -50,7 +49,7 @@ const Navbar = () => {
             <img
               className=" md:h-[7em] w-auto sm:h-[7em]"
               src="/usea.svg"
-
+              alt="Un Stage Et Après Logo"
             />
           </a>
         </div>
@@ -143,12 +142,10 @@ const Navbar = () => {
         <Dialog.Panel className="fixed inset-y-0 right-0 z-10 w-full overflow-y-auto bg-useayl px-6 py-6 sm:max-w-sm sm:ring-1 sm:ring-gray-900/10">
           <div className="flex items-center justify-between">
             <a href="#" className="-m-1.5 p-1.5">
-              <Image
+              <img
                 className=" md:h-[10em] w-auto sm:h-[7em]"
                 src="/usea.svg"
-                alt="USEA logo"
-                width={160}
-                height={64}
+                alt="USEA Logo"
               />
             </a>
             <button
