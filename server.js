@@ -8,24 +8,42 @@ const __dirname = path.dirname(__filename);
 const app = express();
 const PORT = process.env.PORT || 3000;
 
-// Serve static files from the 'out' directory (Next.js static export)
-app.use(express.static(path.join(__dirname, 'out')));
+// Simple static file serving - serve everything from out directory
+app.use('/', express.static(path.join(__dirname, 'out'), {
+  setHeaders: (res, filePath) => {
+    // Set proper MIME types
+    if (filePath.endsWith('.css')) {
+      res.setHeader('Content-Type', 'text/css');
+    } else if (filePath.endsWith('.js')) {
+      res.setHeader('Content-Type', 'application/javascript');
+    } else if (filePath.endsWith('.svg')) {
+      res.setHeader('Content-Type', 'image/svg+xml');
+    } else if (filePath.endsWith('.png')) {
+      res.setHeader('Content-Type', 'image/png');
+    } else if (filePath.endsWith('.jpg') || filePath.endsWith('.jpeg')) {
+      res.setHeader('Content-Type', 'image/jpeg');
+    } else if (filePath.endsWith('.html')) {
+      res.setHeader('Content-Type', 'text/html');
+    }
+    
+    // Disable caching for development
+    res.setHeader('Cache-Control', 'no-cache, no-store, must-revalidate');
+  }
+}));
 
-// Handle specific routes
-app.get('/', (req, res) => {
-  res.sendFile(path.join(__dirname, 'out', 'index.html'));
-});
-
+// Handle specific HTML routes (since static middleware handles most files)
 app.get('/EnModeCarriere', (req, res) => {
-  res.sendFile(path.join(__dirname, 'out', 'EnModeCarriere.html'));
+  res.sendFile(path.join(__dirname, 'out', 'EnModeCarriere', 'index.html'));
 });
 
 app.get('/MentionLegale', (req, res) => {
-  res.sendFile(path.join(__dirname, 'out', 'MentionLegale.html'));
+  res.sendFile(path.join(__dirname, 'out', 'MentionLegale', 'index.html'));
 });
 
-// Handle 404 errors
+// Catch-all for 404 (after static files are checked)
 app.use((req, res) => {
+  // Log the failed request for debugging
+  console.log('404 for:', req.url);
   res.status(404).sendFile(path.join(__dirname, 'out', '404.html'));
 });
 
