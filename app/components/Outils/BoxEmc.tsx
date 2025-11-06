@@ -10,6 +10,12 @@ const getImagePath = (imageName: string) => {
   return `${basePath}/${imageName}`;
 };
 
+// Helper function to handle route paths with basePath
+const getRoutePath = (route: string) => {
+  const basePath = process.env.NODE_ENV === 'production' ? '/app2test' : '';
+  return `${basePath}${route}`;
+};
+
 const BoxEmc = () => {
   const control = useAnimation();
   const [ref, inView] = useInView();
@@ -34,7 +40,7 @@ const BoxEmc = () => {
             whileHover={{ scale: 0.92 }}
             whileTap={{ scale: 0.9, borderRadius: "100%" }}
           >
-            <a href="/EnModeCarriere">
+            <a href={getRoutePath("/EnModeCarriere")}>
               {" "}
               <img
                 className="z-10 rounded-xl hover:cursor-pointer hover:opacity-50 md:mt-24 sm:mt-0 mb-4"

@@ -10,6 +10,12 @@ const fadeInVariants = {
   hidden: { opacity: 0 },
 };
 
+// Helper function to handle route paths with basePath
+const getRoutePath = (route: string) => {
+  const basePath = process.env.NODE_ENV === 'production' ? '/app2test' : '';
+  return `${basePath}${route}`;
+};
+
 export default function MentionsLegales() {
   const control = useAnimation();
   const [ref, inView] = useInView({ triggerOnce: true });
@@ -41,7 +47,7 @@ export default function MentionsLegales() {
         className="flex items-center justify-between p-8 md:px-8 sm:justify-center"
         aria-label="Global"
       >
-        <a href="/" className="mt-1.5 pl-1.5">
+        <a href={getRoutePath("/")} className="mt-1.5 pl-1.5">
           <span className="sr-only">Un Stage Et Après</span>
           <img className="h-24 w-auto" src="/useaColor.svg" alt="USEA Logo" />
         </a>
