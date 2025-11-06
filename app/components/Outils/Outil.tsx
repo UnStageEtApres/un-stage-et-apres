@@ -8,6 +8,12 @@ import BoxEmc from "./BoxEmc";
 import Boxpodcast from "./BoxPodcast";
 import Boxcarnet from "./BoxCarnet";
 
+// Get base path for images
+const getImagePath = (imageName: string) => {
+  const basePath = process.env.NODE_ENV === 'production' ? '/app2test' : '';
+  return `${basePath}/${imageName}`;
+};
+
 export const boxTitre = {
   visible: { opacity: 1, transition: { duration: 1, delay: 1 } },
   hidden: { opacity: 1 },
@@ -32,7 +38,7 @@ export default function Outils() {
               1élève1stage
             </h1>
             <div className="z-30 md:hidden w-full text-center mt-6 sm:flex sm:justify-center">
-              <img className="w-[40%] mx-40" src="./logos/Logo_MS3E.png" />
+              <img className="w-[40%] mx-40" src="./logos/Logo_MS3E.png" alt="Logo MS3E" />
             </div>
             <p className=" mt-4 md:text-left sm:text-justify md:text-[1.3vw] sm:text-[3vw] md:pr-12 sm:px-4">
               Notre partenaire du ministère de l’Éducation nationale, de
@@ -62,7 +68,7 @@ export default function Outils() {
             </a>
           </div>
           <div className="z-30 md:block md:rotate-12 sm:rotate-0 w-[40%] text-center mt-16 sm:hidden">
-            <img src="/unEleveUnStage.png" />
+            <img src={getImagePath("unEleveUnStage.png")} alt="Un Élève Un Stage" />
           </div>
         </section>
       </div>

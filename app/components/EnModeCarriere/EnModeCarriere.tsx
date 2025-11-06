@@ -6,6 +6,12 @@ import { motion } from "framer-motion";
 import Player from "./Player";
 import Footer from "@/app/footer";
 
+// Get base path for images
+const getImagePath = (imageName: string) => {
+  const basePath = process.env.NODE_ENV === 'production' ? '/app2test' : '';
+  return `${basePath}/${imageName}`;
+};
+
 export const EnModeCarriere = () => {
   return (
     <div className="emc flex flex-col">
@@ -14,7 +20,7 @@ export const EnModeCarriere = () => {
         className="h-40 md:w-80 md:p-12 sm:w-[60%] sm:p-4"
         href="https://www.unstageetapres.fr"
       >
-        <img src="./useaBleu.svg" alt="USEA Logo" />
+        <img src={getImagePath("useaBleu.svg")} alt="USEA Logo" />
       </Link>
 
         <section className="emcDeux">
@@ -25,7 +31,7 @@ export const EnModeCarriere = () => {
           >
             <img
               className="md:w-[39%] float-right md:mr-[6%] md:mt-[8%] sm:mr-4 sm:w-[80%] sm:mt-10"
-              src="./emcTitre.svg"
+              src={getImagePath("emcTitre.svg")}
               alt="En Mode Carrière"
             />
           </motion.div>
@@ -77,18 +83,18 @@ export const EnModeCarriere = () => {
                 <div className="md:ml-24 sm:ml-0 sm:mt-0 ">
                   <img
                     className="md:w-[55%] sm:w-[60%] border-2 border-useayl rounded-xl -rotate-6 md:-mt-6 shadow-xl"
-                    src="./EMCexempleUn.jpg"
-                    alt="Exemple 1"
+                    src={getImagePath("EMCexempleUn.jpg")}
+                    alt="Exemple EMC 1"
                   />
                   <img
                     className="md:w-[55%] sm:w-[60%] border-2 border-useayl rounded-xl -rotate-6 md:ml-24 -mt-24 sm:ml-16 shadow-xl"
-                    src="./EMCexempleSept.jpg"
-                    alt="Exemple 2"
+                    src={getImagePath("EMCexempleSept.jpg")}
+                    alt="Exemple EMC 7"
                   />
                   <img
                     className="md:w-[55%] sm:w-[60%] border-2 border-useayl rounded-xl -rotate-6 md:ml-48 -mt-24 sm:ml-32 shadow-xl"
-                    src="./EMCexempleTrois.jpg"
-                    alt="Exemple 3"
+                    src={getImagePath("EMCexempleTrois.jpg")}
+                    alt="Exemple EMC 3"
                   />
                 </div>
               </div>
@@ -96,7 +102,7 @@ export const EnModeCarriere = () => {
           </div>
           <div className="w-[50%] md:block sm:hidden">
             <Effetd>
-              <img src="./brahim2.png" alt="Joueur" />
+              <img src={getImagePath("brahim2.png")} alt="Joueur" />
             </Effetd>
           </div>
         </section>
@@ -104,8 +110,8 @@ export const EnModeCarriere = () => {
         <section className=" flex md:flex-row sm:flex-col w-full mt-[0%]">
           <div className="w-[100%] ml-[0%] md:block sm:hidden">
             <Effetg>
-              <img className="w-[80%] -mt-[5%]" src="./cartes1.png" alt="Cartes 1" />
-              <img className="w-[80%] -mt-[20%] ml-[30%]" src="./cartes2.png" alt="Cartes 2" />
+              <img className="w-[80%] -mt-[5%]" src={getImagePath("cartes1.png")} alt="Cartes 1" />
+              <img className="w-[80%] -mt-[20%] ml-[30%]" src={getImagePath("cartes2.png")} alt="Cartes 2" />
             </Effetg>
           </div>
           <div className="md:w-[70%] sm:mt-10 md:mr-[8%] sm:px-4">
@@ -131,17 +137,17 @@ export const EnModeCarriere = () => {
                 <div className="md:ml-24 sm:ml-0 sm:mt-0 ">
                   <img
                     className="md:w-[55%] sm:w-[60%] border-2 border-useayl rounded-xl rotate-6 md:-mt-6 md:ml-0 sm:ml-32 shadow-xl"
-                    src="./EMCexempleSix.jpg"
+                    src={getImagePath("EMCexempleSix.jpg")}
                     alt="Club exemple 1"
                   />
                   <img
                     className="md:w-[55%] sm:w-[60%] border-2 border-useayl rounded-xl rotate-6 md:ml-24 -mt-24 sm:ml-16 shadow-xl"
-                    src="./EMCexempleCinq.jpg"
+                    src={getImagePath("EMCexempleCinq.jpg")}
                     alt="Club exemple 2"
                   />
                   <img
                     className="md:w-[55%] sm:w-[60%] border-2 border-useayl rounded-xl rotate-6 md:ml-48 -mt-24 sm:ml-0 shadow-xl"
-                    src="./EMCexempleQuatre.jpg"
+                    src={getImagePath("EMCexempleQuatre.jpg")}
                     alt="Club exemple 3"
                   />
                 </div>
@@ -176,7 +182,7 @@ export const EnModeCarriere = () => {
 
           <EffetCentre>
             <div className="flex justify-center md:-mt-24 sm:-mt-36 md:mb-8 sm:mb-0 w-[100%]">
-              <img className="md:w-[60%] sm:w-[100%]" src="./ensemble.png" alt="Ensemble" />
+              <img className="md:w-[60%] sm:w-[100%]" src={getImagePath("ensemble.png")} alt="Ensemble" />
             </div>
           </EffetCentre>
           <Footer />

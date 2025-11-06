@@ -9,18 +9,26 @@ const fadeInVariants = {
   hidden: { opacity: 0 },
 };
 
+// Get base path for images
+const getImagePath = (imageName: string) => {
+  // In production with basePath, use the full path
+  // In development, use relative path
+  const basePath = process.env.NODE_ENV === 'production' ? '/app2test' : '';
+  return `${basePath}/${imageName}`;
+};
+
 // Team member data
 const teamMembers = {
   founders: [
     {
       name: "Bastien Le Coz",
       role: "Président - fondateur",
-      image: "/bastien.jpg",
+      image: getImagePath("bastien.jpg"),
     },
     {
       name: "Mickaël Vidal",
       role: "Trésorier - fondateur",
-      image: "/mickael.jpg",
+      image: getImagePath("mickael.jpg"),
     },
   ],
   staff: [
@@ -28,25 +36,25 @@ const teamMembers = {
       name: "Anis Allouch",
       role: "Responsable des partenariats",
       email: "anis@usea.fr",
-      image: "/anis.jpg",
+      image: getImagePath("anis.jpg"),
     },
     {
       name: "Omar Benlaala",
       role: "Responsable pédagogique",
       email: "omar@usea.fr",
-      image: "/omar.jpg",
+      image: getImagePath("omar.jpg"),
     },
     {
       name: "Gabel Trikzi",
       role: "Chargée de missions",
       email: "gabel@usea.fr",
-      image: "/gabel.jpg",
+      image: getImagePath("gabel.jpg"),
     },
     {
       name: "Yasmine ORCHI",
       role: "Chargée de missions",
       email: "yasmine@usea.fr",
-      image: "/yasmine.png",
+      image: getImagePath("yasmine.png"),
     },
   ],
 };
@@ -89,7 +97,7 @@ const TeamCard: React.FC<TeamCardProps> = ({ name, role, image, email }) => {
 
 const Equipe = () => {
   const control = useAnimation();
-  const [ref, inView] = useInView({ triggerOnce: true });
+  const [ref, inView] = useInView({ triggerOnce: true }); 
 
   React.useEffect(() => {
     if (inView) {

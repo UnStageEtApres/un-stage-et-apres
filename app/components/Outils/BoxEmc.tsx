@@ -5,6 +5,12 @@ import { boxTitre } from "./Outil";
 import Link from "next/link";
 import { NewspaperIcon } from "@heroicons/react/20/solid";
 
+// Helper function to handle image paths with basePath
+const getImagePath = (imageName: string) => {
+  const basePath = process.env.NODE_ENV === 'production' ? '/app2test' : '';
+  return `${basePath}/${imageName}`;
+};
+
 const BoxEmc = () => {
   const control = useAnimation();
   const [ref, inView] = useInView();
@@ -33,7 +39,8 @@ const BoxEmc = () => {
               {" "}
               <img
                 className="z-10 rounded-xl hover:cursor-pointer hover:opacity-50 md:mt-24 sm:mt-0 mb-4"
-                src="./emcVisu.png"
+                src={getImagePath("emcVisu.png")}
+                alt="En Mode Carrière Visuel"
               />
             </Link>
           </motion.div>
@@ -42,7 +49,7 @@ const BoxEmc = () => {
             whileTap={{ scale: 0.9, borderRadius: "100%" }}
           >
             <Link target="_blank" href="./ecorientationPresentation.pdf">
-              <img className="rounded-xl hover:opacity-50" src="./ecorientation.png" />
+              <img className="rounded-xl hover:opacity-50" src={getImagePath("ecorientation.png")} alt="Ecorientation" />
             </Link>
           </motion.div>
         </motion.div>
