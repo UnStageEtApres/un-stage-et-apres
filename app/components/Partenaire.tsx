@@ -64,7 +64,7 @@ const supportPartners = [
   { src: "./l55.png", width: "md:w-[6%]" },
   { src: "./l56.png", width: "md:w-[11%]" },
   { src: "./HRmind.png", width: "md:w-[10%]" },
-  { src: "./LogoWinside.svg", width: "md:w-[10%]" },
+  { src: "./logoWinside.svg", width: "md:w-[10%]" },
   { src: "./Primexis.jpg", width: "md:w-[6%]" },
   { src: "./Exalt.png", width: "md:w-[8%]" },
   { src: "./EmersonAuditConseil.svg", width: "md:w-[8%]" },

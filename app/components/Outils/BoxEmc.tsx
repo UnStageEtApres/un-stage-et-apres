@@ -4,16 +4,14 @@ import { motion, useAnimation } from "framer-motion";
 import { boxTitre } from "./Outil";
 import { NewspaperIcon } from "@heroicons/react/20/solid";
 
-// Helper function to handle image paths with basePath
+// Helper function to handle image paths
 const getImagePath = (imageName: string) => {
-  const basePath = process.env.NODE_ENV === 'production' ? '/app2test' : '';
-  return `${basePath}/${imageName}`;
+  return `/${imageName}`;
 };
 
-// Helper function to handle route paths with basePath
+// Helper function to handle route paths
 const getRoutePath = (route: string) => {
-  const basePath = process.env.NODE_ENV === 'production' ? '/app2test' : '';
-  return `${basePath}${route}`;
+  return route;
 };
 
 const BoxEmc = () => {

@@ -6,10 +6,9 @@ import { motion } from "framer-motion";
 import Player from "./Player";
 import Footer from "@/app/footer";
 
-// Get base path for images
+// Get path for images
 const getImagePath = (imageName: string) => {
-  const basePath = process.env.NODE_ENV === 'production' ? '/app2test' : '';
-  return `${basePath}/${imageName}`;
+  return `/${imageName}`;
 };
 
 export const EnModeCarriere = () => {

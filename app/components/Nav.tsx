@@ -1,10 +1,9 @@
 /* eslint-disable @next/next/no-html-link-for-pages */
 import Image from "next/image";
 
-// Helper function to handle route paths with basePath
+// Helper function to handle route paths
 const getRoutePath = (route: string) => {
-  const basePath = process.env.NODE_ENV === 'production' ? '/app2test' : '';
-  return `${basePath}${route}`;
+  return route;
 };
 
 const Nav = () => {

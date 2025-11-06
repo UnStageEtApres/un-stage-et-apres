@@ -10,10 +10,9 @@ const fadeInVariants = {
   hidden: { opacity: 0 },
 };
 
-// Helper function to handle route paths with basePath
+// Helper function to handle route paths
 const getRoutePath = (route: string) => {
-  const basePath = process.env.NODE_ENV === 'production' ? '/app2test' : '';
-  return `${basePath}${route}`;
+  return route;
 };
 
 export default function MentionsLegales() {

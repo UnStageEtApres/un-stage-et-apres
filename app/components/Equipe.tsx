@@ -9,12 +9,9 @@ const fadeInVariants = {
   hidden: { opacity: 0 },
 };
 
-// Get base path for images
+// Get path for images
 const getImagePath = (imageName: string) => {
-  // In production with basePath, use the full path
-  // In development, use relative path
-  const basePath = process.env.NODE_ENV === 'production' ? '/app2test' : '';
-  return `${basePath}/${imageName}`;
+  return `/${imageName}`;
 };
 
 // Team member data
@@ -80,7 +77,7 @@ const TeamCard: React.FC<TeamCardProps> = ({ name, role, image, email }) => {
 
       {/* Content */}
       <div className="relative pt-14 px-6 md:px-12 pb-6">
-        <h2 className="text-white font-medium text-2xl leading-[1.5]">{name}</h2>
+        <h2 className="text-white font-small text-xl leading-[1.5]">{name}</h2>
         <p className="text-useayl font-normal">{role}</p>
         {email && (
           <a
