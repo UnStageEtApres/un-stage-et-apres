@@ -1,9 +1,9 @@
+/* eslint-disable @next/next/no-html-link-for-pages */
 "use client";
 
 import { motion, useAnimation } from "framer-motion";
 import { useInView } from "react-intersection-observer";
 import { useEffect } from "react";
-import Link from "next/link";
 
 const fadeInVariants = {
   visible: { opacity: 1, transition: { duration: 0.6, delay: 0.5 } },
@@ -41,10 +41,10 @@ export default function MentionsLegales() {
         className="flex items-center justify-between p-8 md:px-8 sm:justify-center"
         aria-label="Global"
       >
-        <Link href="/" className="mt-1.5 pl-1.5">
+        <a href="/" className="mt-1.5 pl-1.5">
           <span className="sr-only">Un Stage Et Après</span>
           <img className="h-24 w-auto" src="/useaColor.svg" alt="USEA Logo" />
-        </Link>
+        </a>
       </motion.nav>
 
       {/* Content */}

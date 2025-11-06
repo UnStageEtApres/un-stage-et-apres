@@ -1,4 +1,4 @@
-import Link from "next/link";
+/* eslint-disable @next/next/no-html-link-for-pages */
 import Image from "next/image";
 const Nav = () => {
   return (
@@ -7,7 +7,7 @@ const Nav = () => {
       aria-label="Global"
     >
       <div className="flex lg:flex-1 sm:flex-0">
-        <Link href="/" className="-m-1.5 p-1.5">
+        <a href="/" className="-m-1.5 p-1.5">
           <span className="sr-only">USEA</span>
            <Image
               className="md:h-[10em] w-auto sm:h-[7em]"
@@ -16,7 +16,7 @@ const Nav = () => {
               width={356}
               height={160}
             />
-        </Link>
+        </a>
       </div>
     </nav>
   );

@@ -1,8 +1,7 @@
 import React from "react";
-import { useInView } from "@react-spring/web";
+import { useInView } from "react-intersection-observer";
 import { motion, useAnimation } from "framer-motion";
 import { boxTitre } from "./Outil";
-import Link from "next/link";
 import { NewspaperIcon } from "@heroicons/react/20/solid";
 
 // Helper function to handle image paths with basePath
@@ -35,22 +34,22 @@ const BoxEmc = () => {
             whileHover={{ scale: 0.92 }}
             whileTap={{ scale: 0.9, borderRadius: "100%" }}
           >
-            <Link href="EnModeCarriere">
+            <a href="/EnModeCarriere">
               {" "}
               <img
                 className="z-10 rounded-xl hover:cursor-pointer hover:opacity-50 md:mt-24 sm:mt-0 mb-4"
                 src={getImagePath("emcVisu.png")}
                 alt="En Mode Carrière Visuel"
               />
-            </Link>
+            </a>
           </motion.div>
           <motion.div
             whileHover={{ scale: 0.92 }}
             whileTap={{ scale: 0.9, borderRadius: "100%" }}
           >
-            <Link target="_blank" href="./ecorientationPresentation.pdf">
+            <a target="_blank" href="./ecorientationPresentation.pdf">
               <img className="rounded-xl hover:opacity-50" src={getImagePath("ecorientation.png")} alt="Ecorientation" />
-            </Link>
+            </a>
           </motion.div>
         </motion.div>
 
